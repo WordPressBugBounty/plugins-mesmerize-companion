@@ -6,7 +6,8 @@
  *
  * License: GPLv3 or later
  * License URI: https://www.gnu.org/licenses/gpl-3.0.en.html
- * Version: 1.6.175
+ * Version: 1.6.177
+ * Requires at least: 7.0
  * Text Domain: mesmerize-companion
  */
 
@@ -21,7 +22,7 @@ if ( ! defined( 'MESMERIZE_COMPANION_PHP_VERSION' ) ) {
 }
 
 if ( ! defined( 'MESMERIZE_COMPANION_VERSION' ) ) {
-	define( 'MESMERIZE_COMPANION_VERSION', '1.6.175' );
+	define( 'MESMERIZE_COMPANION_VERSION', '1.6.177' );
 }
 
 function mesmerize_companion_php_version_notice() {     ?>

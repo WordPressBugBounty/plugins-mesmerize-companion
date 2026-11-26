@@ -12,7 +12,7 @@ class Assets {
 		return $isScriptDebug;
 	}
 
-	public static function enqueue( $type = 'style', $handle, $args = array() ) {
+	public static function enqueue( $type, $handle, $args = array() ) {
 		/** @var \Mesmerize\Companion $companion */
 		$companion = \Mesmerize\Companion::instance();
 		$data      = array_merge(

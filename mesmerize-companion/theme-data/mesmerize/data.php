@@ -1,7 +1,7 @@
 <?php
 
 return array(
-	'version'      => '1.6.173',
+	'version'      => '1.6.177',
 	'content_type' => 'free',
 	'themes'       => array(
 		'mesmerize',
