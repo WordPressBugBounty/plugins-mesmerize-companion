@@ -2,7 +2,7 @@
 
 Contributors: horearadu, extendthemes
 Tags: mesmerize companion, drag, drop, builder
-Stable tag: 1.6.177
+Stable tag: 1.6.179
 Requires at least: 7.0
 Tested up to: 7.2
 Requires PHP: 5.6
